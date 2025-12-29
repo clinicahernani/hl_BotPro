@@ -1,0 +1,9 @@
+iqoptionapi
+pandas
+numpy
+pandas_ta          # Biblioteca avançada para os 50+ indicadores
+tensorflow         # Para o motor LSTM/GRU
+scikit-learn       # Para Regimes de Mercado e Simulações
+python-dotenv      # Segurança de credenciais
+requests           # Comunicação com APIs de Notícias
+colorama           # Logs estruturados com cores
